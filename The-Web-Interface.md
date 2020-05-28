@@ -12,3 +12,14 @@ On the UDP monitoring, the information displayed on each channel are : channel n
 ![UDP Monitoring Details](https://1.bp.blogspot.com/-bqPBfOpAK1Q/Xs8rTu5fqPI/AAAAAAAA0GQ/_eA3Fcw0VuA8xXqTqfNkd8W8TMwd6JL8wCLcBGAsYHQ/s640/UDPDetails.png)
 
 The details page shows detailed information of the channel. If there are more than 1 profiles, each profile will be seperated in different sections, with their own bitrate, continuity rate, and PID table.
+
+# HLS Monitoring Interface
+## Dashboard
+![HLS Monitoring Dashboard](https://1.bp.blogspot.com/-FLRr3KVW9os/Xs8tNa5E3cI/AAAAAAAA0Gc/vdeHyva6I_gWNn90nzHYXV1fiksY2sBJwCLcBGAsYHQ/s640/HLSWeb.png)
+
+The HLS dashboard is mostly the same with the UDP dashboard. The differences is that the channel status information includes : buffering time instead of continuity rate.
+
+## Details
+![HLS Monitoring Details](https://1.bp.blogspot.com/-HaffYeHTpHI/Xs8tNp_xpBI/AAAAAAAA0Gg/-DFI_BmJPcs55H4cokTvJ4YXJ-1qI5SVgCLcBGAsYHQ/s640/HLSDetails.png)
+
+The details page shows all the monitored properties in table. Buffer time will be non-zero if a segment download time needed exceeds the segment duration. Downloaded segment shows how many segments successfully downloaded.
